@@ -26,5 +26,23 @@ Entre 1842 y 1843 , lovenlace tradujo el ingles y reviso el articulo del ingenie
 * En 1936 , **Alan Turing propuso la maquina de Turing , un modelo teorico que degune la computabilidad universal.
 esto significa que cualquier problema puede resolverse mediante intrucciones (CODIGO)
 
+![ EVOLUCION DE LA COMPUTACION Y LA IMAGEN](file:///Users/adri/Downloads/Diseño%20sin%20título%20(9).pdf)
+![ EVOLUCION DE LA COMPUTACION Y LA IMAGEN](file:///Users/adri/Downloads/Diseño%20sin%20título%20(10).pdf)
+
+## Despertar visual 
+
+### Artistas y algoritmos 
+* En los años 60's se crea una escena artistica de la comunicación digital → **Arte computacional**  Utilizando armas de guerra como lo eran los computadores en su origen para desarrollar arte.
+
+### Arte y cibernetica 
+oorganizado por Jorge Glusgerg 
+ 
+ **John & James Whitney**
+ * Fueron pioneros en el trabajo con Computer Graphics Animation
+ * Modifico un computador de la 2da guerra mundial , convirtio los voltajes en movimiento de camara y luz para pintar sobre celuloide eh introduce el conceto de Diseño Parametrico
+
+**Sketchpad** 
+* 1963 core el primer programa informatico que permitia dibujar directamente en una pantalla usando un lapiz
+* Introduce la Programacion Orientada a Objetos de forma visual 
 
 
