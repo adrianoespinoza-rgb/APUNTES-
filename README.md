@@ -43,6 +43,16 @@ oorganizado por Jorge Glusgerg
 
 **Sketchpad** 
 * 1963 core el primer programa informatico que permitia dibujar directamente en una pantalla usando un lapiz
-* Introduce la Programacion Orientada a Objetos de forma visual 
+* Introduce la Programacion Orientada a Objetos de forma visual
+
+**Software Libre**
+Democratización del Creative Coding
+
+Software Libre: 1983 Richard Stellman inició el Proyecto GNU
+1985  Manifiesto GNU y se funda la Free Software Foundation
+
+**John Maeda**
+* Interseccion tecnologia + arte + diseño 
+
 
 
